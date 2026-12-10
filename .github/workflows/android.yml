@@ -43,10 +43,6 @@ jobs:
           mkdir -p project
           unzip -o BIHARI-CHAT-cloud-build.zip -d project
           cp -a project/. .
-
-      - name: Fix AndroidX Core version
-        run: |
-                   sed -i 's/1.19.1/1.17.0/g' android/variables.gradle android/build.gradle   
       - name: Install dependencies
         run: npm ci
 
